@@ -1,0 +1,42 @@
+import type { ReactNode } from 'react'
+import { Link } from 'react-router'
+import { Mail } from 'lucide-react'
+import { Page } from '@/components/Page'
+import { Button } from '@/components/ui/button'
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
+import { SITE } from '@/data/site'
+
+const FAQ: { q: string; a: ReactNode }[] = [
+  { q: "I don't hear any sounds", a: <>Check <b>Settings → Sound effects</b> in the game and turn up your phone's <b>media</b> volume (not the ringer volume).</> },
+  { q: "I don't feel vibration", a: <>Check <b>Settings → Vibration</b> in the game. On Android, the phone's own <i>Touch feedback</i> / <i>Vibration</i> setting must be on too.</> },
+  { q: 'I lost my progress', a: <>Progress is saved only on your phone. Uninstalling the game or clearing its data deletes it, and it can't be recovered, because we don't keep a copy.</> },
+  { q: 'How do I delete my data?', a: <>Uninstall the game, or go to <i>Android Settings → Apps → Lab Mix → Storage → Clear data</i>. We don't store any of your data ourselves. See the <Link className="text-[#3b6fd8] underline" to="/privacy">privacy policy</Link>.</> },
+  { q: 'How do I stop personalised ads?', a: <>In <i>Android Settings → Google → Ads</i> (or <i>Privacy → Ads</i>) you can delete your advertising ID or opt out of personalised ads.</> },
+  { q: 'How do I unlock the next lab?', a: <>Get ★★★ on all 25 levels of the current lab. Replay any level from the map to improve its stars. See <Link className="text-[#3b6fd8] underline" to="/how-to-play#labs-and-the-level-map">How to play</Link>.</> },
+  { q: 'The lab keeps going KA-BOOM!', a: <>Keep one tube empty for as long as you can, and build on colours that already have two or three layers together. <b>Undo</b> rewinds up to 5 pours and <b>Hint</b> shows a good next move. After a KA-BOOM, <b>Continue</b> keeps your board with extra time.</> },
+]
+
+export function Support() {
+  return (
+    <Page emoji="💬" hue="#5aa9ff" title="Support" subtitle="Stuck, found a bug, or have an idea? We're here to help.">
+      <div className="juicy my-5 flex flex-wrap items-center justify-between gap-4 rounded-[20px] bg-[linear-gradient(135deg,#5aa9ff,#8d6bff)] p-5 text-white">
+        <p className="m-0 max-w-md text-base">
+          <b className="block font-heading text-[22px]">Email us</b>
+          Tell us what happened and which level you were on. In the game, <b>Settings → Feedback</b> fills in your app version for you. We usually reply within a few days.
+        </p>
+        <Button asChild variant="sun" size="chunky"><a href={`mailto:${SITE.email}`}><Mail /> {SITE.email}</a></Button>
+      </div>
+      <h2 className="mt-8 mb-3 flex items-center gap-2.5 text-[26px] font-bold">
+        <span aria-hidden className="h-6 w-2.5 rounded-md border-2 border-ink bg-sky" /> Common questions
+      </h2>
+      <Accordion type="single" collapsible className="flex flex-col gap-3">
+        {FAQ.map((f) => (
+          <AccordionItem key={f.q} value={f.q} className="juicy overflow-hidden rounded-2xl border-b-[3px]! bg-white last:border-b-[3px]">
+            <AccordionTrigger className="px-4 py-3.5 font-heading text-lg font-semibold hover:no-underline data-[state=open]:bg-paper">{f.q}</AccordionTrigger>
+            <AccordionContent className="px-4 pt-3 text-base leading-relaxed">{f.a}</AccordionContent>
+          </AccordionItem>
+        ))}
+      </Accordion>
+    </Page>
+  )
+}

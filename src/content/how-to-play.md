@@ -1,0 +1,120 @@
+> *Prof. Fizzwick has rushed off to the Grand Research Summit and left Pip, his brand-new intern,
+> in charge of the lab. The mixtures are unstable — sort them before they go KA-BOOM!*
+
+## Goal
+
+Sort the liquids so that **every tube holds a single colour** (or is empty).
+A level is solved the moment the last tube is sorted.
+
+## Controls
+
+| Action | How |
+|---|---|
+| Pick up a tube | Tap it — it lifts slightly |
+| Pour | With a tube lifted, tap another tube |
+| Put it down | Tap the lifted tube again, or tap empty space |
+
+You can tap as fast as you like: if a tube is still busy pouring, your tap waits its turn and happens as soon as the tube is free.
+
+## Pouring rules
+
+- You can only pour **onto the same colour** or **into an empty tube**.
+- A pour moves **all matching layers on top** — as many as fit.
+- A tube holds **4 layers**.
+- A tube that's already complete (4 of one colour) can't be picked up.
+
+If a move isn't allowed you'll hear a buzz, the tube gives a little shake, and your tube goes back down.
+
+### Special tubes and layers (later labs)
+
+A card explains each one the first time you meet it.
+
+- **Mystery layers "?"** (from level 51): some lower layers are hidden. A hidden layer is revealed as
+  soon as it becomes the top layer of its tube (pour off whatever sits above it).
+- **Slim tube** (from level 76): one spare tube holds only **3 layers**. Use it as a helper; it can
+  never be a finished tube.
+- **One spare tube** (from level 126): only one empty tube, so plan your moves and keep an Undo handy.
+
+## The stability fuse ⚗️
+
+The bar under the level title is the lab's **stability fuse**. It drains from green to red, and the
+clock next to it shows the time left.
+
+- Solve the level before it runs out.
+- Near the end it **pulses red** and your phone buzzes — hurry!
+- In the **last 10 seconds** a clock ticks every second and red alarm lights flash behind the lab.
+- If it runs out… **KA-BOOM.** Pip ends up covered in soot. Tap **Continue** to keep your board and get
+  extra time, or **Try again** to restart the level. If you don't choose within 30 seconds, the game
+  goes back to the title screen.
+
+**Dead ends:** if your moves leave the board with **no possible way to solve it**, the lab goes
+KA-BOOM straight away ("NO MOVES! … think it through and try again"). Tap **Try again** to restart the
+level, or **Undo** to rewind your last moves and find a better way.
+
+Every level gets **2:00**, plus **15 seconds for each tube beyond 4** (e.g. 5 tubes = 2:15, 9 tubes = 3:15). Later labs scale the time to their difficulty. Harder levels have more colours, up to 8 colours and 10 tubes on screen.
+
+## Lab tools
+
+| Button | What it does |
+|---|---|
+| **Undo** | Rewinds up to your last **5 pours** in one go (undone moves don't count). **2 free per level**; the badge shows how many are left. When it says **AD**, watch a short video for **+1 undo** (as often as you like) |
+| **Restart** | Asks first, then starts the level completely over: a fresh board and fuse, and all power-ups reset (including anything earned from videos) |
+| **Hint** | Highlights a good next move. **5 free per level**; then **AD**: watch a short video for **+1 hint**. If no solution exists from here, it tells you to undo or restart (and no hint is used up) |
+| **+ Tube** | The **half tube** (holds 2 layers) is always on the board, greyed out with a lock and an **AD** tag. Watch a short video (tap it, or the Tube button) to unlock it — **once per level**. Restarting the level locks it again |
+
+## Settings ⚙️
+
+Tap **Settings** on the title screen (or the gear at the top-right during a level) to turn **Sound effects**, **Music**,
+**Visual effects** (bubbles, ripples, bursts) and **Vibration** on or off, and to share the game,
+rate it, or send us feedback. The fuse is paused while Settings is open (and while the game is in the background).
+
+## Leaving a level
+
+Press **Back** once and a reminder pops up; press it again (or tap **Home**) to get **"Quit this level?"**.
+Quitting loses your progress on that level. The timer is paused while the question is open.
+
+## Finished tubes
+
+When a tube is full of one colour, stars and confetti pop out of it and a **cork** seals it. Corked tubes
+are done: they can't be picked up again.
+
+## Stars
+
+Every level starts at **★★★ with a full star meter** (the gold bar under the timer). It goes down as you play:
+
+- **Time:** it drains steadily. You keep ★★★ until half the level's time is used, ★★ until 80%, then ★.
+- **Moves:** under the meter, **COMPLETE WITHIN X MOVES** counts down with every move you make. Each level
+  starts from its own target, worked out from its own solution, so harder levels allow more moves. Use few moves to keep
+  ★★★; extra moves knock the meter down, and going past the target (it turns red) leaves you with ★.
+
+The meter shows whichever is lower, and you get the stars it shows **at the moment you solve the level**.
+Using **Hint** or **+ Tube** caps it at ★★, and **Continue** after a KA-BOOM caps it at ★. A solved
+level always earns at least ★. Undo takes undone moves off your count.
+
+Your **best** result for every level is saved. Tap **Replay** on the win card to try for more stars; a replay can only improve your best.
+
+## Labs and the level map
+
+There are **200 levels in 8 labs of 25**, each with its own look: Basement Lab, Greenhouse, Chem Tower,
+Observatory, Ice Lab, Volcano Lab, Ocean Lab and Space Station. Lab 1 is gentle; every lab after it is
+harder (more colours, mystery layers, fewer spare tubes, a tighter fuse). Finish level 200 and you've
+completed every lab; more are on the way.
+Tap **Map** on the title screen to open the map: level 1 is at the bottom and you climb upward. Your
+current level glows, cleared levels show their best stars, and levels you haven't reached are locked.
+
+The **next lab stays hidden under clouds until every level in the current lab has ★★★** (75 stars).
+Replay any cleared level from the map to improve its stars.
+
+ **Play** always continues at your furthest
+open level.
+
+## Story
+
+The comic intro plays the first time you tap **Play**. Tap anywhere to reveal the next panel, or **Skip**. It ends back on the title screen.
+Watch it again any time with **Story** on the title screen.
+
+## Tips
+
+- Keep an empty tube free for as long as you can — it's your most valuable tool.
+- Build on colours that already have two or three layers stacked together.
+- Stuck? Undo a few moves before reaching for a hint.

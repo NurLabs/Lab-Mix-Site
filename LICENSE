@@ -1,0 +1,9 @@
+Copyright (c) 2026 NurLabs. All rights reserved.
+
+This repository contains the source of the Lab Mix website, together with artwork and
+screenshots from the game Lab Mix. It is published for viewing only. No permission is granted
+to copy, modify, distribute or use the code, text, artwork or screenshots, in whole or in part,
+without prior written permission from NurLabs.
+
+Third-party packages are used under their own licences (see package.json and node_modules).
+The Fredoka and Geist fonts are licensed under the SIL Open Font License 1.1.
