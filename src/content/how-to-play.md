@@ -87,9 +87,10 @@ are done: they can't be picked up again.
 
 Every level starts at **★★★ with a full star meter** (the gold bar under the timer). It goes down as you play:
 
-- **Time:** it drains steadily. You keep ★★★ until half the level's time is used, ★★ until 80%, then ★.
-- **Moves:** each level has a target worked out from its own solution, so harder levels allow more moves. Use few moves
-  to keep ★★★; extra moves knock the meter down to ★★ and then ★. (The **MOVES LEFT** counter is the level's move
+- **Time:** the meter stays full for the **first half** of the level's time. After that it drains: you keep ★★★
+  until 75% of the time is used, ★★ until 90%, then ★.
+- **Moves:** each level has a target worked out from its own solution, so harder levels allow more moves. A good,
+  not perfect, solve keeps ★★★; wandering around knocks the meter down to ★★ and then ★. (The **MOVES LEFT** counter is the level's move
   limit, which is roomier than the star targets.)
 - A star you lose **blinks three times and turns grey**.
 
