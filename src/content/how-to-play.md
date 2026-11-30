@@ -51,6 +51,11 @@ clock next to it shows the time left.
 KA-BOOM straight away ("NO MOVES! … think it through and try again"). Tap **Try again** to restart the
 level, or **Undo** to rewind your last moves and find a better way.
 
+**Moves left:** every level also has a **move limit**. The **MOVES LEFT** counter under the star meter
+counts down with every pour and turns red for the last 3. At 0 the board stops: watch a short video for
+**5 more moves** (once per try), or **Quit** and the lab goes KA-BOOM, then **Try again** or go **Home**.
+Undo gives moves back, so rewinding before you run out is free.
+
 Every level gets **2:00**, plus **15 seconds for each tube beyond 4** (e.g. 5 tubes = 2:15, 9 tubes = 3:15). Later labs scale the time to their difficulty. Harder levels have more colours, up to 8 colours and 10 tubes on screen.
 
 ## Lab tools
@@ -83,12 +88,13 @@ are done: they can't be picked up again.
 Every level starts at **★★★ with a full star meter** (the gold bar under the timer). It goes down as you play:
 
 - **Time:** it drains steadily. You keep ★★★ until half the level's time is used, ★★ until 80%, then ★.
-- **Moves:** under the meter, **COMPLETE WITHIN X MOVES** counts down with every move you make. Each level
-  starts from its own target, worked out from its own solution, so harder levels allow more moves. Use few moves to keep
-  ★★★; extra moves knock the meter down, and going past the target (it turns red) leaves you with ★.
+- **Moves:** each level has a target worked out from its own solution, so harder levels allow more moves. Use few moves
+  to keep ★★★; extra moves knock the meter down to ★★ and then ★. (The **MOVES LEFT** counter is the level's move
+  limit, which is roomier than the star targets.)
+- A star you lose **blinks three times and turns grey**.
 
 The meter shows whichever is lower, and you get the stars it shows **at the moment you solve the level**.
-Using **Hint** or **+ Tube** caps it at ★★, and **Continue** after a KA-BOOM caps it at ★. A solved
+Using **Hint** or **+ Tube** caps it at ★★, and **Continue** after a KA-BOOM or **extra moves** from a video cap it at ★. A solved
 level always earns at least ★. Undo takes undone moves off your count.
 
 Your **best** result for every level is saved. Tap **Replay** on the win card to try for more stars; a replay can only improve your best.
@@ -100,7 +106,7 @@ Observatory, Ice Lab, Volcano Lab, Ocean Lab and Space Station. Lab 1 is gentle;
 harder (more colours, mystery layers, fewer spare tubes, a tighter fuse). Finish level 200 and you've
 completed every lab; more are on the way.
 Tap **Map** on the title screen to open the map: level 1 is at the bottom and you climb upward. Your
-current level glows, cleared levels show their best stars, and levels you haven't reached are locked.
+current level glows gold, cleared levels show their best stars and a colour (**green ★★★**, **orange ★★**, **red ★**), and levels you haven't reached are locked.
 
 The **next lab stays hidden under clouds until every level in the current lab has ★★★** (75 stars).
 Replay any cleared level from the map to improve its stars.
