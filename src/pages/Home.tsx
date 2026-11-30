@@ -111,7 +111,7 @@ export function Home() {
         </div>
       </Section>
 
-      <Section id="labs" title="Eight labs to explore" sub="Every lab has its own look and its own trick. Get ★★★ on every level to clear the clouds and open the next one.">
+      <Section id="labs" title="Eight labs to explore" sub="Every lab has its own look and its own trick. Collect 45 of a lab's 75 stars to clear the clouds and open the next one.">
         <Slideshow items={LABS} label="The eight labs" delay={3800} itemClass="basis-[300px]" render={(lab, _a, i) => (
           <figure className="juicy-deep relative m-0 h-[460px] overflow-hidden rounded-[26px] text-left" style={{ background: lab.bg }}>
             <img src={asset(lab.src)} alt={`${lab.name} level map`} loading="lazy" className="absolute inset-0 size-full object-cover object-[50%_62%]" />

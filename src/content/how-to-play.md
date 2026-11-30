@@ -109,7 +109,7 @@ completed every lab; more are on the way.
 Tap **Map** on the title screen to open the map: level 1 is at the bottom and you climb upward. Your
 current level glows gold, cleared levels show their best stars and a colour (**green ★★★**, **orange ★★**, **red ★**), and levels you haven't reached are locked.
 
-The **next lab stays hidden under clouds until every level in the current lab has ★★★** (75 stars).
+The **next lab stays hidden under clouds until you collect 45 of the current lab's 75 stars** (60%) and clear its last level.
 Replay any cleared level from the map to improve its stars.
 
  **Play** always continues at your furthest

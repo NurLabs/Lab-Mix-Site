@@ -12,7 +12,7 @@ const FAQ: { q: string; a: ReactNode }[] = [
   { q: 'I lost my progress', a: <>Progress is saved only on your phone. Uninstalling the game or clearing its data deletes it, and it can't be recovered, because we don't keep a copy.</> },
   { q: 'How do I delete my data?', a: <>Uninstall the game, or go to <i>Android Settings → Apps → Lab Mix → Storage → Clear data</i>. We don't store any of your data ourselves. See the <Link className="text-[#3b6fd8] underline" to="/privacy">privacy policy</Link>.</> },
   { q: 'How do I stop personalised ads?', a: <>In <i>Android Settings → Google → Ads</i> (or <i>Privacy → Ads</i>) you can delete your advertising ID or opt out of personalised ads.</> },
-  { q: 'How do I unlock the next lab?', a: <>Get ★★★ on all 25 levels of the current lab. Replay any level from the map to improve its stars. See <Link className="text-[#3b6fd8] underline" to="/how-to-play#labs-and-the-level-map">How to play</Link>.</> },
+  { q: 'How do I unlock the next lab?', a: <>Collect 45 of the 75 stars in the current lab (60%) and clear its last level. Replay any level from the map to improve its stars. See <Link className="text-[#3b6fd8] underline" to="/how-to-play#labs-and-the-level-map">How to play</Link>.</> },
   { q: 'The lab keeps going KA-BOOM!', a: <>Keep one tube empty for as long as you can, and build on colours that already have two or three layers together. <b>Undo</b> rewinds up to 5 pours and <b>Hint</b> shows a good next move. After a KA-BOOM, <b>Continue</b> keeps your board with extra time.</> },
 ]
 
