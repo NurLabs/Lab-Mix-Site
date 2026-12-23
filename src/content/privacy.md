@@ -1,6 +1,6 @@
 Lab Mix — Color Sort Experiment ("the game") is developed by NurLabs ("we").
-This policy explains what the game does with information about you. Short version: **your game data stays on your device**;
-the only third party is **Google AdMob**, which shows the game's ads (see *Advertising* below).
+This policy explains what the game does with information about you. Short version: **we never receive your game data**;
+the only third party in the game is **Google AdMob**, which shows its ads (see *Advertising* below).
 
 
 ## Information we collect
@@ -13,22 +13,29 @@ described in *Advertising* below.
 
 ## Information stored on your device
 
-To remember your progress, the game saves a small amount of data **locally on your device only**:
+To remember your progress, the game saves a small amount of data **on your device**:
 
 | Data | Purpose |
 |---|---|
 | Your progress (furthest level reached and your best stars and moves for each level) | So you continue where you left off and see your stars on the map |
+| The worlds, glass and juice you've unlocked with stars, and which ones you use | So your look stays the way you left it |
+| The achievement badges you've collected, and whether you've had a KA-BOOM | To show your badges, points and player level |
 | Whether you have watched the story intro, and which tip cards you've seen | So they don't replay every time |
 | Your settings (sound, music, visual effects, vibration) | To remember your preferences |
 | How many levels you've won | To decide when to show the store's "rate this app" prompt |
 
-This data is never transmitted to us or anyone else. Uninstalling the game (or clearing its data in *Android Settings → Apps → Lab Mix → Storage*) removes it
-permanently. Because we never receive this data, there is nothing for us to delete on our side.
+The game doesn't send this data to us or to advertisers. Uninstalling the game (or clearing its data in *Android Settings → Apps → Lab Mix → Storage*)
+removes it from your device. Because we never receive this data, there is nothing for us to delete on our side.
+
+**Android backup:** if backup is turned on in your phone's settings, Android may include this saved data in the backup kept in **your own Google Account**,
+so it can be restored when you reinstall the game or change phones. Google handles that backup and we can't see it. You can turn it off or
+delete it in your phone's backup settings.
 
 ## Permissions
 
 The game uses your device's **vibration / haptics** for feedback. It does not request access to your
-contacts, location, camera, microphone, photos or files. It uses the internet only so that ads can be shown.
+contacts, location, camera, microphone, photos or files. It uses the internet to show ads. Links in Settings, such as
+*How to play* and this policy, open in your browser.
 
 ## Share, rate and feedback buttons
 
@@ -39,7 +46,8 @@ The Settings screen has buttons that hand off to other apps **only when you tap 
 - **Rate** opens the game's store page.
 - **Feedback** opens your email app with a pre-filled message to our support address, including the
   app version and your device platform (e.g. "android 34") so we can help. Nothing is sent unless you
-  send the email yourself, and we only use what you send to reply to you.
+  send the email yourself. We use what you send only to help you and to fix problems, and you can ask us to delete
+  your emails at any time.
 
 After you've won a few levels, the game may ask Google Play to show its standard
 "rate this app" prompt. That prompt is provided and handled by the store, under the store's privacy
@@ -55,8 +63,8 @@ Ads are limited to content rated suitable for general audiences with parental gu
 
 The game shows ads using **Google AdMob** (Google's Mobile Ads SDK):
 
-- a small **banner** at the bottom of the title screen and below the game controls (never over the puzzle), and
-- **optional videos** you can choose to watch for an extra tube, undo or hint. These play only when
+- a small **banner** at the bottom of the home screen and below the game controls (never over the puzzle), and
+- **optional videos** you can choose to watch for an extra tube, undo, hint or 5 more moves. These play only when
   you tap **Watch**.
 
 To show, measure and limit ads, and to prevent fraud, the SDK may collect and share with Google:
@@ -67,6 +75,8 @@ crash data for the SDK). See [how Google uses information from apps that use its
 **Your choices:**
 - If you're in the EEA, the UK or Switzerland, or another region where consent is required, the game
   asks for your consent through Google's consent form before personalised ads are shown.
+- To see that consent form again and change your answer, clear the game's data in your Android settings. This also deletes your
+  progress in the game.
 - You can reset or delete your advertising ID, or opt out of personalised ads, in your device
   settings (Android: *Settings → Google → Ads* or *Privacy → Ads*).
 
@@ -77,10 +87,15 @@ with the app and are not loaded from the internet.
 
 Google Play's own privacy policy applies to downloading and installing the game.
 
+## This website
+
+This website has no accounts, ads, analytics or cookies of its own. It is hosted on GitHub Pages, and GitHub may log visitors' IP addresses for security
+(see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)).
+
 ## Changes to this policy
 
-If future versions add other features that handle personal data (for example online leaderboards or
-analytics), this policy will be updated **before** those features are released, and the effective date
+If future versions add other features that handle personal data (for example sign-in, cloud saves,
+online leaderboards or analytics), this policy will be updated **before** those features are released, and the effective date
 above will change.
 
 ## Contact

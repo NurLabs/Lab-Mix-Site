@@ -45,13 +45,13 @@ clock next to it shows the time left.
 - In the **last 10 seconds** a clock ticks every second and red alarm lights flash behind the lab.
 - If it runs out… **KA-BOOM.** Pip ends up covered in soot. Tap **Continue** to keep your board and get
   extra time, or **Try again** to restart the level. If you don't choose within 30 seconds, the game
-  goes back to the title screen.
+  goes back to the home screen.
 
 **Dead ends:** if your moves leave the board with **no possible way to solve it**, the lab goes
 KA-BOOM straight away ("NO MOVES! … think it through and try again"). Tap **Try again** to restart the
 level, or **Undo** to rewind your last moves and find a better way.
 
-**Moves left:** every level also has a **move limit**. The **MOVES LEFT** counter under the star meter
+**Moves left:** every level also has a **move limit**. The **MOVES** counter next to the star meter
 counts down with every pour and turns red for the last 3. At 0 the board stops: watch a short video for
 **5 more moves** (once per try), or **Quit** and the lab goes KA-BOOM, then **Try again** or go **Home**.
 Undo gives moves back, so rewinding before you run out is free.
@@ -64,12 +64,12 @@ Every level gets **2:00**, plus **15 seconds for each tube beyond 4** (e.g. 5 tu
 |---|---|
 | **Undo** | Rewinds up to your last **5 pours** in one go (undone moves don't count). **2 free per level**; the badge shows how many are left. When it says **AD**, watch a short video for **+1 undo** (as often as you like) |
 | **Restart** | Asks first, then starts the level completely over: a fresh board and fuse, and all power-ups reset (including anything earned from videos) |
-| **Hint** | Highlights a good next move. **5 free per level**; then **AD**: watch a short video for **+1 hint**. If no solution exists from here, it tells you to undo or restart (and no hint is used up) |
+| **Hint** | Shows a good next move: the tube to pour from rises and glows, then the tube to pour into. Tap it again before you move to see the same hint again for free. **5 free per level**; then **AD**: watch a short video for **+1 hint**. If no solution exists from here, it tells you to undo or restart (and no hint is used up) |
 | **+ Tube** | The **half tube** (holds 2 layers) is always on the board, greyed out with a lock and an **AD** tag. Watch a short video (tap it, or the Tube button) to unlock it — **once per level**. Restarting the level locks it again |
 
 ## Settings ⚙️
 
-Tap **Settings** on the title screen (or the gear at the top-right during a level) to turn **Sound effects**, **Music**,
+Tap the **gear** at the top right, on the home screen or during a level, to turn **Sound effects**, **Music**,
 **Visual effects** (bubbles, ripples, bursts) and **Vibration** on or off, and to share the game,
 rate it, or send us feedback. The fuse is paused while Settings is open (and while the game is in the background).
 
@@ -90,7 +90,7 @@ Every level starts at **★★★ with a full star meter** (the gold bar under t
 - **Time:** the meter stays full for the **first half** of the level's time. After that it drains: you keep ★★★
   until 75% of the time is used, ★★ until 90%, then ★.
 - **Moves:** each level has a target worked out from its own solution, so harder levels allow more moves. A good,
-  not perfect, solve keeps ★★★; wandering around knocks the meter down to ★★ and then ★. (The **MOVES LEFT** counter is the level's move
+  not perfect, solve keeps ★★★; wandering around knocks the meter down to ★★ and then ★. (The **MOVES** counter is the level's move
   limit, which is roomier than the star targets.)
 - A star you lose **blinks three times and turns grey**.
 
@@ -106,19 +106,34 @@ There are **200 levels in 8 labs of 25**, each with its own look: Basement Lab, 
 Observatory, Ice Lab, Volcano Lab, Ocean Lab and Space Station. Lab 1 is gentle; every lab after it is
 harder (more colours, mystery layers, fewer spare tubes, a tighter fuse). Finish level 200 and you've
 completed every lab; more are on the way.
-Tap **Map** on the title screen to open the map: level 1 is at the bottom and you climb upward. Your
-current level glows gold, cleared levels show their best stars and a colour (**green ★★★**, **orange ★★**, **red ★**), and levels you haven't reached are locked.
+Tap **Map** on the home screen to open the map: level 1 is at the bottom and you climb upward. Your
+current level glows gold with Pip's picture beside it, cleared levels show their best stars and a colour (**green ★★★**, **orange ★★**, **red ★**), and levels you haven't reached are locked.
 
 The **next lab stays hidden under clouds until you collect 45 of the current lab's 75 stars** (60%) and clear its last level.
 Replay any cleared level from the map to improve its stars.
 
- **Play** always continues at your furthest
-open level.
+- Each lab has a **story panel** partway up. Clear the lab's 10th level to read it.
+- Every 5th level is a little trickier and has a spiky badge. The last one in a lab has a red badge.
+- Tap the **dots** on the right to jump between the labs you've opened, and **Level …** at the bottom to go back to your own level.
+- Dark silhouettes show the labs ahead, and some that are still being made.
+
+**Play** always continues at your furthest open level.
+
+## Customize
+
+Tap **Customize** on the home screen and swipe through **10 worlds**. Each one comes with a painted background, a glass style and a set
+of juice colours. Unlock worlds with the stars you earn. Spending them there never lowers your stars on the map or closes a lab.
+In a world you own, tap **Glass** or **Juice** to mix in other pieces you've unlocked. Worlds only change how the game looks, not how hard it is.
+
+## Achievements
+
+Tap **Trophies** on the home screen to see all **26 achievements**. When you've earned a badge, tap it to **collect** it: its points raise
+your player level. Tap any badge to see how to get it.
 
 ## Story
 
-The comic intro plays the first time you tap **Play**. Tap anywhere to reveal the next panel, or **Skip**. It ends back on the title screen.
-Watch it again any time with **Story** on the title screen.
+The comic intro plays the first time you tap **Play**. Tap anywhere to reveal the next panel, or **Skip**. It ends back on the home screen.
+Read it again any time with **Story** on the home screen.
 
 ## Tips
 

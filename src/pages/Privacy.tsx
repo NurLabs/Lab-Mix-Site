@@ -5,7 +5,7 @@ import { SITE } from '@/data/site'
 
 const GLANCE = [
   ['🙅', 'No account', 'No sign-in, no profile, nothing to hack.'],
-  ['📱', 'Progress stays on your phone', 'Levels, stars and settings never leave your device.'],
+  ['📱', 'Progress is saved on your phone', 'We never receive your levels, stars or settings.'],
   ['📺', 'Ads by Google AdMob', 'AdMob uses your advertising ID to show and measure ads.'],
 ]
 
