@@ -11,8 +11,14 @@ export const SITE = {
   termsUpdated: '23 December 2026',
 } as const
 
-/** Public file under /public, prefixed with the deploy base path. */
-export const asset = (p: string) => `${import.meta.env.BASE_URL}${p.replace(/^\//, '')}`
+declare const __IMAGE_VERSIONS__: Record<string, string>
+
+/** Public file under /public, with the deploy base path and, for pictures, a version that changes with the file. */
+export const asset = (p: string) => {
+  const file = p.replace(/^\//, '')
+  const version = __IMAGE_VERSIONS__[file]
+  return `${import.meta.env.BASE_URL}${file}${version ? `?v=${version}` : ''}`
+}
 
 export type RouteMeta = { path: string; title: string; description: string }
 export const ROUTES: RouteMeta[] = [
