@@ -3,7 +3,7 @@
 The public website for **Lab Mix — Color Sort Experiment**, a colour sort puzzle game by NurLabs:
 <https://nurlabs.github.io/Lab-Mix-Site/>
 
-Pages: home, how to play, support and the privacy policy (the privacy URL used in the app and on Google Play).
+Pages: home, how to play, what's new, support, terms and the privacy policy (the privacy URL used in the app and on Google Play).
 
 ## Stack
 
@@ -30,14 +30,15 @@ Node 22.18 or newer (the prerender script is TypeScript run directly by Node).
 |---|---|
 | Site facts (name, email, URL, routes and their titles) | `src/data/site.ts` |
 | Slideshow content (screenshots, labs, comic panels) | `src/data/slides.ts`, images in `public/img/` |
-| Privacy policy and how-to-play text | `src/content/*.md` |
+| Release notes (add every version, newest first) | `src/data/releases.ts` |
+| Privacy policy, terms and how-to-play text | `src/content/*.md` |
 | Support FAQ | `src/pages/Support.tsx` |
 | Theme colours and "juicy" utilities | `src/index.css` |
 | Juicy button variants (`sun`, `mint`, `sky`, `pink`; sizes `chunky`, `icon-chunky`) | `src/components/ui/button.tsx` |
 
 Adding a page: create it in `src/pages/`, add a `<Route>` in `src/App.tsx` and an entry in `ROUTES` (`src/data/site.ts`) so it gets prerendered and listed in the sitemap.
 
-When the privacy policy changes, update `privacyUpdated` in `src/data/site.ts`.
+When the privacy policy changes, update `privacyUpdated` in `src/data/site.ts` (`termsUpdated` for the terms).
 
 ## Deploy
 

@@ -7,6 +7,7 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Wordmark } from '@/components/Wordmark'
 import { Slideshow, PhoneFrame } from '@/components/Slideshow'
 import { GAMEPLAY, LABS, COMIC } from '@/data/slides'
+import { LATEST } from '@/data/releases'
 import { SITE, asset } from '@/data/site'
 
 const BUBBLES = [
@@ -17,7 +18,7 @@ const BUBBLES = [
 const STATS = [
   ['200', 'levels to solve', '#e2466f'],
   ['8', 'themed labs', '#2f8de0'],
-  ['3', 'sneaky twists', '#a35cf0'],
+  ['10', 'worlds to unlock', '#a35cf0'],
   ['0', 'sign-ups needed', '#1fae63'],
 ]
 
@@ -32,8 +33,10 @@ const FEATURES = [
   ['⭐', 'Three-star chase', 'Beat the fuse in few moves for ★★★, and replay any level to do better.'],
   ['❓', 'Fresh twists', 'Mystery layers, a slim tube and a single spare tube keep later labs surprising.'],
   ['💡', 'Help when stuck', 'Undo, hints and an extra half tube, so a tricky board never ends your run.'],
-  ['🎨', 'Juicy and calm', 'Glossy buttons, bubbles and corks, without flashing noise.'],
-  ['📴', 'Plays offline', 'No account and no sign-in. Your progress stays on your phone.'],
+  ['🎨', 'Make it yours', 'Unlock worlds with your stars, each with its own glass and juice colours.'],
+  ['🏆', '26 achievements', 'Collect badges, earn points and raise your player level.'],
+  ['🗺️', 'A map worth climbing', 'Eight painted labs, each with a story panel waiting halfway up.'],
+  ['📴', 'Plays offline', 'No account and no sign-in. Your progress is saved on your phone.'],
 ]
 
 function Section({ id, title, sub, children }: { id?: string; title: string; sub?: string; children: ReactNode }) {
@@ -67,7 +70,8 @@ export function Home() {
           className="pointer-events-none absolute -inset-x-[40vw] -top-64 -z-10 h-[1200px] animate-[spin-slow_120s_linear_infinite] opacity-50 [background:repeating-conic-gradient(from_0deg_at_50%_50%,rgba(255,255,255,.05)_0deg_9deg,transparent_9deg_18deg)] [mask-image:radial-gradient(circle_at_50%_50%,#000_0_25%,transparent_60%)]"
         />
         <div className="min-w-0">
-          <Badge className="juicy mb-5 h-auto rounded-full bg-sun px-3.5 py-1 font-heading text-[15px] font-bold text-ink">{SITE.playStatus}</Badge>
+          <Badge className="juicy mb-2.5 h-auto rounded-full bg-sun px-3.5 py-1 font-heading text-[15px] font-bold text-ink">{SITE.playStatus}</Badge>
+          <Link to="/whats-new" className="mb-5 block font-heading font-semibold text-[#e6e3ff] underline decoration-sun decoration-2 underline-offset-4 hover:text-white">New in {LATEST.version}: {LATEST.title}</Link>
           <Wordmark />
           <p className="mx-auto my-6 max-w-lg text-[19px] text-[#e6e3ff] md:mx-0">
             The professor has rushed off to a big meeting and left Pip, the brand-new intern, in charge of the lab. Sort every bubbling potion into its
@@ -125,8 +129,8 @@ export function Home() {
         )} />
       </Section>
 
-      <Section title="A comic story" sub="Meet Prof. Fizzwick and Pip, and find out why the lab is about to blow.">
-        <Slideshow items={COMIC} label="Story comic panels" delay={5200} itemClass="basis-[min(600px,84vw)]" render={(s, _a, i) => (
+      <Section title="A manhwa story" sub="Meet Prof. Fizzwick and Pip, and find out why the lab is about to blow.">
+        <Slideshow items={COMIC} label="Story comic panels" delay={5200} itemClass="basis-[min(360px,78vw)]" render={(s, _a, i) => (
           <figure className="m-0 text-center">
             <div className={`overflow-hidden rounded-[10px] border-4 border-ink bg-white shadow-[0_8px_0_#0b0b19] ${i % 2 ? 'rotate-1' : '-rotate-1'}`}>
               <img src={asset(s.src)} alt={s.alt} loading="lazy" className="block w-full" />
@@ -155,8 +159,8 @@ export function Home() {
         </div>
         <Card className="juicy-deep mt-7 block rounded-[18px] px-5 py-4 text-left text-base ring-0">
           <CardContent className="p-0">
-            <strong>Free to play.</strong> Lab Mix shows small banner ads and offers optional videos you can choose to watch for an extra undo, hint or tube.
-            There are no in-app purchases. See the <Link to="/privacy" className="font-medium text-[#3b6fd8] underline">privacy policy</Link>.
+            <strong>Free to play.</strong> Lab Mix shows small banner ads and offers optional videos you can choose to watch for an extra undo, hint, tube or moves.
+            There are no in-app purchases. See the <Link to="/privacy" className="font-medium text-[#3b6fd8] underline">privacy policy</Link> and the <Link to="/terms" className="font-medium text-[#3b6fd8] underline">terms of use</Link>.
           </CardContent>
         </Card>
       </section>

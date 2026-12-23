@@ -7,7 +7,8 @@ export const SITE = {
   url: 'https://nurlabs.github.io/Lab-Mix-Site',
   description: 'A colour sort puzzle game. Pour, sort and seal 200 levels of bubbling potions before the lab goes KA-BOOM.',
   playStatus: 'Coming soon to Google Play',
-  privacyUpdated: '29 November 2026',
+  privacyUpdated: '23 December 2026',
+  termsUpdated: '23 December 2026',
 } as const
 
 /** Public file under /public, prefixed with the deploy base path. */
@@ -17,6 +18,8 @@ export type RouteMeta = { path: string; title: string; description: string }
 export const ROUTES: RouteMeta[] = [
   { path: '/', title: 'Lab Mix — Color Sort Experiment', description: SITE.description },
   { path: '/how-to-play', title: 'How to play · Lab Mix', description: 'Rules, controls, the stability fuse, stars, lab tools and tips for Lab Mix.' },
+  { path: '/whats-new', title: "What's new · Lab Mix", description: 'Release notes for every version of Lab Mix: new features, improvements and fixes.' },
   { path: '/support', title: 'Support · Lab Mix', description: 'Get help with Lab Mix: sounds, vibration, progress, data and ads.' },
   { path: '/privacy', title: 'Privacy policy · Lab Mix', description: 'What Lab Mix does with information about you. Short version: very little.' },
+  { path: '/terms', title: 'Terms of use · Lab Mix', description: 'The rules for using Lab Mix, in plain words.' },
 ]

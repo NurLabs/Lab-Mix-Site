@@ -7,6 +7,7 @@ const YEAR = new Date().getFullYear()
 
 const NAV = [
   { to: '/how-to-play', label: 'How to play' },
+  { to: '/whats-new', label: "What's new" },
   { to: '/support', label: 'Support' },
   { to: '/privacy', label: 'Privacy' },
 ]
@@ -57,7 +58,7 @@ export function Layout() {
       <footer className="px-4 pb-10 pt-10 text-center text-sm text-lilac">
         <nav aria-label="Footer" className="mb-2 flex flex-wrap justify-center gap-x-5 gap-y-1 font-heading font-semibold">
           <Link to="/" className="hover:text-white">Lab Mix</Link>
-          {NAV.map((n) => <Link key={n.to} to={n.to} className="hover:text-white">{n.label}</Link>)}
+          {[...NAV, { to: '/terms', label: 'Terms' }].map((n) => <Link key={n.to} to={n.to} className="hover:text-white">{n.label}</Link>)}
         </nav>
         <p>
           © {YEAR} {SITE.developer} ·{' '}
