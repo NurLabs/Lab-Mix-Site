@@ -11,6 +11,27 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: '1.0.4',
+    date: 'December 2026',
+    title: 'Daily puzzles, 22 languages',
+    intro: 'A fresh puzzle every day, the lab in your language, and a KA-BOOM worth watching.',
+    added: [
+      'Daily Experiment: one new puzzle every day, the same for everyone. Play 7 days in a row for 5 extra stars.',
+      '22 languages. The game follows your phone, or you can search and pick a language in Settings.',
+      'An animated explosion when the lab goes KA-BOOM.',
+      'Professor Fizzwick shows new interns around on level 1, and explains Undo and Hint when you unlock them.',
+      'Pip warns you with a sound and a buzz when time is running out.',
+      'New things to unlock as you play: Undo at level 2, Trophies at 5, Daily Experiment at 10, Customize at 15 and Hint at 20.',
+      'A message on the home screen when a newer version is ready on Google Play.',
+    ],
+    improved: [
+      'Your level, time, stars and moves now share one small card at the top, so the puzzle has more room.',
+      'Clearer wording all over the game.',
+      'Pop-ups and settings share one tidy design.',
+      'The game needs less memory, which helps older phones.',
+    ],
+  },
+  {
     version: '1.0.3',
     date: 'December 2026',
     title: 'The big makeover',
