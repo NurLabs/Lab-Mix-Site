@@ -33,9 +33,13 @@ const FEATURES = [
   ['⭐', 'Three-star chase', 'Beat the fuse in few moves for ★★★, and replay any level to do better.'],
   ['❓', 'Fresh twists', 'Mystery layers, a slim tube and a single spare tube keep later labs surprising.'],
   ['💡', 'Help when stuck', 'Undo, hints and an extra half tube, so a tricky board never ends your run.'],
+  ['💥', 'A proper KA-BOOM', 'Let the fuse run out and watch the lab go up in an anime explosion.'],
+  ['🎓', 'Learn as you play', 'The professor shows you around on level 1, and new tools unlock along the way.'],
+  ['📅', 'A new puzzle daily', 'The Daily Experiment is the same for everyone. Keep a 7-day streak for extra stars.'],
   ['🎨', 'Make it yours', 'Unlock worlds with your stars, each with its own glass and juice colours.'],
   ['🏆', '26 achievements', 'Collect badges, earn points and raise your player level.'],
   ['🗺️', 'A map worth climbing', 'Eight painted labs, each with a story panel waiting halfway up.'],
+  ['🌍', '22 languages', 'The game follows your phone, or pick your own language in Settings.'],
   ['📴', 'Plays offline', 'No account and no sign-in. Your progress is saved on your phone.'],
 ]
 

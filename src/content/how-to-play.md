@@ -14,6 +14,8 @@ A level is solved the moment the last tube is sorted.
 | Pour | With a tube lifted, tap another tube |
 | Put it down | Tap the lifted tube again, or tap empty space |
 
+On level 1, Professor Fizzwick shows you around and points out what everything on the screen does. Tap to continue, or **Skip**.
+
 You can tap as fast as you like: if a tube is still busy pouring, your tap waits its turn and happens as soon as the tube is free.
 
 ## Pouring rules
@@ -37,13 +39,13 @@ A card explains each one the first time you meet it.
 
 ## The stability fuse ⚗️
 
-The bar under the level title is the lab's **stability fuse**. It drains from green to red, and the
+The ring around the level number at the top is the lab's **stability fuse**. It drains from green to red, and the
 clock next to it shows the time left.
 
 - Solve the level before it runs out.
-- Near the end it **pulses red** and your phone buzzes — hurry!
-- In the **last 10 seconds** a clock ticks every second and red alarm lights flash behind the lab.
-- If it runs out… **KA-BOOM.** Pip ends up covered in soot. Tap **Continue** to keep your board and get
+- When a fifth of the time is left, Pip pops up to warn you with a sound and a buzz — hurry!
+- In the **last 10 seconds** Pip warns you again, a clock ticks every second and red alarm lights flash behind the lab.
+- If it runs out… **KA-BOOM.** The lab blows up (tap to skip the animation). Tap **Continue** to keep your board and get
   extra time, or **Try again** to restart the level. If you don't choose within 30 seconds, the game
   goes back to the home screen.
 
@@ -51,7 +53,7 @@ clock next to it shows the time left.
 KA-BOOM straight away ("NO MOVES! … think it through and try again"). Tap **Try again** to restart the
 level, or **Undo** to rewind your last moves and find a better way.
 
-**Moves left:** every level also has a **move limit**. The **MOVES** counter next to the star meter
+**Moves left:** every level also has a **move limit**. The **MOVES** counter under the star meter
 counts down with every pour and turns red for the last 3. At 0 the board stops: watch a short video for
 **5 more moves** (once per try), or **Quit** and the lab goes KA-BOOM, then **Try again** or go **Home**.
 Undo gives moves back, so rewinding before you run out is free.
@@ -62,16 +64,16 @@ Every level gets **2:00**, plus **15 seconds for each tube beyond 4** (e.g. 5 tu
 
 | Button | What it does |
 |---|---|
-| **Undo** | Rewinds up to your last **5 pours** in one go (undone moves don't count). **2 free per level**; the badge shows how many are left. When it says **AD**, watch a short video for **+1 undo** (as often as you like) |
+| **Undo** (from level 2) | Rewinds up to your last **5 pours** in one go (undone moves don't count). **2 free per level**; the badge shows how many are left. When it says **AD**, watch a short video for **+1 undo** (as often as you like) |
 | **Restart** | Asks first, then starts the level completely over: a fresh board and fuse, and all power-ups reset (including anything earned from videos) |
-| **Hint** | Shows a good next move: the tube to pour from rises and glows, then the tube to pour into. Tap it again before you move to see the same hint again for free. **5 free per level**; then **AD**: watch a short video for **+1 hint**. If no solution exists from here, it tells you to undo or restart (and no hint is used up) |
+| **Hint** (from level 20) | Shows a good next move: the tube to pour from rises and glows, then the tube to pour into. Tap it again before you move to see the same hint again for free. **5 free per level**; then **AD**: watch a short video for **+1 hint**. If no solution exists from here, it tells you to undo or restart (and no hint is used up) |
 | **+ Tube** | The **half tube** (holds 2 layers) is always on the board, greyed out with a lock and an **AD** tag. Watch a short video (tap it, or the Tube button) to unlock it — **once per level**. Restarting the level locks it again |
 
 ## Settings ⚙️
 
 Tap the **gear** at the top right, on the home screen or during a level, to turn **Sound effects**, **Music**,
-**Visual effects** (bubbles, ripples, bursts) and **Vibration** on or off, and to share the game,
-rate it, or send us feedback. The fuse is paused while Settings is open (and while the game is in the background).
+**Visual effects** (bubbles, ripples, bursts, the KA-BOOM animation) and **Vibration** on or off, to change the **Language**, and to share the game,
+rate it, or send us feedback. There are 22 languages: search for yours, or keep **Same as phone**. The fuse is paused while Settings is open (and while the game is in the background).
 
 ## Leaving a level
 
@@ -85,7 +87,7 @@ are done: they can't be picked up again.
 
 ## Stars
 
-Every level starts at **★★★ with a full star meter** (the gold bar under the timer). It goes down as you play:
+Every level starts at **★★★ with a full star meter** (the gold bar at the top). It goes down as you play:
 
 - **Time:** the meter stays full for the **first half** of the level's time. After that it drains: you keep ★★★
   until 75% of the time is used, ★★ until 90%, then ★.
@@ -119,15 +121,23 @@ Replay any cleared level from the map to improve its stars.
 
 **Play** always continues at your furthest open level.
 
+## Daily Experiment
+
+From level 10, tap **Daily** on the home screen for a new puzzle every day, the same for everyone. The next one arrives at midnight.
+Mondays start gently and Sundays are the hardest.
+
+- The stars you earn here count towards unlocking worlds in **Customize**. They don't open labs on the map.
+- Solve it every day to build a **streak**: every 7 days in a row give **5 extra stars**.
+
 ## Customize
 
-Tap **Customize** on the home screen and swipe through **10 worlds**. Each one comes with a painted background, a glass style and a set
+From level 15, tap **Customize** on the home screen and swipe through **10 worlds**. Each one comes with a painted background, a glass style and a set
 of juice colours. Unlock worlds with the stars you earn. Spending them there never lowers your stars on the map or closes a lab.
 In a world you own, tap **Glass** or **Juice** to mix in other pieces you've unlocked. Worlds only change how the game looks, not how hard it is.
 
 ## Achievements
 
-Tap **Trophies** on the home screen to see all **26 achievements**. When you've earned a badge, tap it to **collect** it: its points raise
+From level 5, tap **Trophies** on the home screen to see all **26 achievements**. When you've earned a badge, tap it to **collect** it: its points raise
 your player level. Tap any badge to see how to get it.
 
 ## Story

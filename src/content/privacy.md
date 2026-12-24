@@ -21,7 +21,9 @@ To remember your progress, the game saves a small amount of data **on your devic
 | The worlds, glass and juice you've unlocked with stars, and which ones you use | So your look stays the way you left it |
 | The achievement badges you've collected, and whether you've had a KA-BOOM | To show your badges, points and player level |
 | Whether you have watched the story intro, and which tip cards you've seen | So they don't replay every time |
-| Your settings (sound, music, visual effects, vibration) | To remember your preferences |
+| Your Daily Experiment results (stars and moves for each day) | To show your calendar and streak, and count the stars you earned |
+| Which newly unlocked buttons you've already opened | So the "New" label goes away |
+| Your settings (sound, music, visual effects, vibration, language) | To remember your preferences |
 | How many levels you've won | To decide when to show the store's "rate this app" prompt |
 
 The game doesn't send this data to us or to advertisers. Uninstalling the game (or clearing its data in *Android Settings → Apps → Lab Mix → Storage*)
@@ -34,7 +36,7 @@ delete it in your phone's backup settings.
 ## Permissions
 
 The game uses your device's **vibration / haptics** for feedback. It does not request access to your
-contacts, location, camera, microphone, photos or files. It uses the internet to show ads. Links in Settings, such as
+contacts, location, camera, microphone, photos or files. It uses the internet to show ads and to ask Google Play whether there is a newer version (see *Updates* below). Links in Settings, such as
 *How to play* and this policy, open in your browser.
 
 ## Share, rate and feedback buttons
@@ -52,6 +54,12 @@ The Settings screen has buttons that hand off to other apps **only when you tap 
 After you've won a few levels, the game may ask Google Play to show its standard
 "rate this app" prompt. That prompt is provided and handled by the store, under the store's privacy
 policy; the game never sees your rating or review.
+
+## Updates
+
+When the game opens, it asks the **Google Play** app on your phone whether a newer version is available. If there is one, the game
+shows a message, and Google Play installs the update only if you choose to. Google Play handles this under its own privacy policy.
+We don't receive anything from this check.
 
 ## Children
 
