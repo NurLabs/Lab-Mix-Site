@@ -108,4 +108,4 @@ above will change.
 
 ## Contact
 
-Questions about privacy, or a request about your data? Email us at **[trav62031@gmail.com](mailto:trav62031@gmail.com)**.
+Questions about privacy, or a request about your data? Email us at **[shahbaazalam78@gmail.com](mailto:shahbaazalam78@gmail.com)**.
