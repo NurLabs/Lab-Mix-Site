@@ -19,9 +19,10 @@ export const RELEASES: Release[] = [
       'Gems: earn them by solving new levels, improving your stars and solving the Daily Experiment.',
       'Elixirs, from level 8: the Sorting Elixir finishes a tube, the Master Elixir sorts the whole board, and the Frost Elixir freezes the timer.',
       'The Shop: a welcome gift, elixirs, gem packs, Remove ads and the way to Customize, all in one place.',
+      'Ad privacy in Settings: change your choice about personalised ads, wherever the law gives you one.',
       'Continue: close the game in the middle of a level and carry on later, with the same board and time.',
     ],
-    fixed: ['Quitting a level now really starts it again next time.'],
+    fixed: ['Quitting a level now really starts it again next time.', 'A damaged save no longer costs you your progress: the game keeps a second copy.', 'If something goes wrong, you can try again instead of facing a blank screen.'],
   },
   {
     version: '1.0.4',

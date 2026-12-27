@@ -28,6 +28,8 @@ To remember your progress, the game saves a small amount of data **on your devic
 | Your settings (sound, music, visual effects, vibration, language) | To remember your preferences |
 | How many levels you've won | To decide when to show the store's "rate this app" prompt |
 
+The game keeps a second copy of your progress, worlds, badges, gems and purchases on the same device, in case the first gets damaged.
+
 The game doesn't send this data to us or to advertisers. Uninstalling the game (or clearing its data in *Android Settings → Apps → Lab Mix → Storage*)
 removes it from your device. Because we never receive this data, there is nothing for us to delete on our side.
 
@@ -85,8 +87,7 @@ crash data for the SDK). See [how Google uses information from apps that use its
 **Your choices:**
 - If you're in the EEA, the UK or Switzerland, or another region where consent is required, the game
   asks for your consent through Google's consent form before personalised ads are shown.
-- To see that consent form again and change your answer, clear the game's data in your Android settings. This also deletes your
-  progress in the game.
+- To change your answer later, open *Settings → Ad privacy* in the game. The button is there wherever such a choice is required.
 - You can reset or delete your advertising ID, or opt out of personalised ads, in your device
   settings (Android: *Settings → Google → Ads* or *Privacy → Ads*).
 
