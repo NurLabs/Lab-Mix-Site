@@ -1,0 +1,39 @@
+.tube { position: relative; display: block; width: var(--tube-w, 3.4rem); }
+.tube-glass {
+  display: flex;
+  flex-direction: column-reverse;
+  height: calc(var(--tube-w, 3.4rem) * 3.7);
+  padding-top: calc(var(--tube-w, 3.4rem) * 0.35);
+  overflow: hidden;
+  position: relative;
+  border: 3px solid #fffc;
+  border-top-width: 5px;
+  border-radius: 0.3rem 0.3rem 99rem 99rem;
+  background: #0b091966;
+}
+/* Cylinder shading over glass and juice. */
+.tube-glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0004, #fff5 22%, #fff0 45%, #0003);
+}
+/* Rising: the colour is there at once. Draining: it stays until the layer is gone. */
+.tube-layer { height: 0; background-color: transparent; transition: height 260ms ease-in 200ms, background-color 0s 470ms; }
+.tube-layer[data-full] { height: 25%; transition: height 280ms ease-out 260ms; }
+
+.tube-cork {
+  position: absolute;
+  z-index: 1;
+  top: -0.8rem;
+  left: 16%;
+  right: 16%;
+  height: 1.5rem;
+  border: 3px solid var(--color-ink);
+  border-radius: 0.35rem 0.35rem 0.6rem 0.6rem;
+  background: linear-gradient(#dfae76, #b9773f);
+  opacity: 0;
+  transform: translateY(-1.6rem);
+  transition: none;
+}
+.tube[data-corked] .tube-cork { opacity: 1; transform: none; transition: transform 240ms ease-in 620ms, opacity 100ms 620ms; }
