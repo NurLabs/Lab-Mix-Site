@@ -1,30 +1,25 @@
 import source from '@/content/how-to-play.md?raw'
-import { Page } from '@/components/Page'
-import { Prose, TocChips } from '@/components/Markdown'
-import { Slideshow, PhoneFrame } from '@/components/Slideshow'
-import { GAMEPLAY } from '@/data/slides'
-import { asset } from '@/data/site'
+import { MarkdownContents } from '@/ui/Contents'
+import { DocPage } from '@/ui/DocPage'
+import { Prose } from '@/ui/Markdown'
+import { Phone } from '@/ui/Phone'
 
-// Show the screenshots right after "Controls", before the detailed rules.
-const [intro, rest] = (() => {
-  const at = source.indexOf('## Pouring rules')
-  return at < 0 ? [source, ''] : [source.slice(0, at), source.slice(at)]
-})()
+// The screenshots go right after "Controls", before the detailed rules.
+const at = source.indexOf('## Pouring rules')
+const SHOTS = [
+  { shot: 'pour', alt: 'A tube tilting and pouring into another tube' },
+  { shot: 'mystery', alt: 'A level with hidden question-mark layers' },
+  { shot: 'win', alt: 'The Sorted! card with three stars' },
+]
 
 export function HowToPlay() {
   return (
-    <Page emoji="🧪" hue="#3ddc84" title="How to play" subtitle="Everything you need to keep the lab from going KA-BOOM.">
-      <TocChips source={source} />
-      <Prose source={intro} />
-      <div className="-mx-5 my-4 border-y-[3px] border-ink bg-[linear-gradient(#24224a,#14152b)] py-3 sm:-mx-9">
-        <Slideshow items={GAMEPLAY} label="Gameplay screenshots" delay={0} itemClass="basis-[220px]" render={(s) => (
-          <figure className="m-0 text-center">
-            <PhoneFrame src={asset(s.src)} alt={s.alt} />
-            <figcaption className="mt-3 font-heading font-semibold text-[#e6e3ff]">{s.caption}</figcaption>
-          </figure>
-        )} />
+    <DocPage art="point" focus="50% 25%" title="How to play" subtitle="Everything you need to keep the lab in one piece." aside={<MarkdownContents source={source} />}>
+      <Prose source={source.slice(0, at)} />
+      <div className="my-8 grid grid-cols-3 gap-3 sm:gap-5">
+        {SHOTS.map((s) => <Phone key={s.shot} {...s} className="max-sm:rounded-2xl max-sm:border-4 max-sm:[&_img]:rounded-xl" />)}
       </div>
-      <Prose source={rest} />
-    </Page>
+      <Prose source={source.slice(at)} />
+    </DocPage>
   )
 }

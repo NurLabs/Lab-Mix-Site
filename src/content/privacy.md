@@ -124,4 +124,4 @@ above will change.
 
 ## Contact
 
-Questions about privacy, or a request about your data? Email us at **[shahbaazalam78@gmail.com](mailto:shahbaazalam78@gmail.com)**.
+Questions about privacy, or a request about your data? Write to us from the [Support page](/support).

@@ -1,13 +1,14 @@
+import { SITE } from '@/config/site'
 import source from '@/content/terms.md?raw'
-import { Page } from '@/components/Page'
-import { Prose } from '@/components/Markdown'
-import { SITE } from '@/data/site'
+import { MarkdownContents } from '@/ui/Contents'
+import { DocPage } from '@/ui/DocPage'
+import { Prose } from '@/ui/Markdown'
 
 export function Terms() {
   return (
-    <Page emoji="📜" hue="#ff9a5c" title="Terms of use" subtitle="The rules for using Lab Mix, in plain words.">
-      <p className="mt-3 inline-block self-start rounded-full bg-paper px-3 py-1 text-sm text-muted-foreground">Effective date: {SITE.termsUpdated}</p>
+    <DocPage art="phone" focus="50% 60%" title="Terms of use" subtitle="The rules for using Lab Mix, in plain words." aside={<MarkdownContents source={source} />}>
+      <p className="font-semibold">Effective date: {SITE.termsUpdated}</p>
       <Prose source={source} />
-    </Page>
+    </DocPage>
   )
 }

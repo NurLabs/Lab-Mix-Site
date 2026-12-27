@@ -83,4 +83,4 @@ version applies.
 
 ## Contact
 
-Questions about these terms? Email us at **[shahbaazalam78@gmail.com](mailto:shahbaazalam78@gmail.com)**.
+Questions about these terms? Write to us from the [Support page](/support).

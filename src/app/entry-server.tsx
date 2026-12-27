@@ -1,9 +1,10 @@
 import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import { StaticRouter } from 'react-router'
-import App from './App.tsx'
+import App from './App'
 
-export { ROUTES, SITE } from './data/site'
+export { NOT_FOUND_TITLE, ROUTES } from '@/config/routes'
+export { SITE } from '@/config/site'
 
 export function render(url: string) {
   const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || '/'

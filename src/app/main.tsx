@@ -1,9 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router'
-import './index.css'
-import App from './App.tsx'
-import { ROUTES } from './data/site'
+import '@/styles/index.css'
+import App from './App'
+import { ROUTES } from '@/config/routes'
 
 const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || '/'
 const app = (

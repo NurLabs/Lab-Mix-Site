@@ -11,7 +11,7 @@ const base = process.env.BASE_PATH ?? '/Lab-Mix-Site/'
 // Fingerprint of every picture, so its address changes when the picture does (no stale browser copies).
 const publicDir = path.resolve(import.meta.dirname, 'public')
 const imageVersions = Object.fromEntries(
-  globSync('img/**/*.{jpg,png}', { cwd: publicDir }).sort().map((file) => [
+  globSync('img/**/*.{jpg,png,webp}', { cwd: publicDir }).sort().map((file) => [
     file.split(path.sep).join('/'),
     createHash('sha256').update(readFileSync(path.join(publicDir, file))).digest('hex').slice(0, 8),
   ]),
@@ -21,7 +21,7 @@ export default defineConfig({
   base,
   define: { __IMAGE_VERSIONS__: JSON.stringify(imageVersions) },
   plugins: [react(), tailwindcss()],
-  // One small app (React + router + markdown); a single ~180 kB gzip bundle is fine.
+  // One small app (React + router + markdown); a single bundle is fine.
   build: { chunkSizeWarningLimit: 700 },
   resolve: {
     alias: { '@': path.resolve(import.meta.dirname, './src') },

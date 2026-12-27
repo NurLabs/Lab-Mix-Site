@@ -42,7 +42,7 @@ A card explains each one the first time you meet it.
 
 Every **10th level** is a boss: a grumpy mixture with a harder board. Beat it for the first time to win **15 extra gems**. Bosses are marked with a skull on the map.
 
-## The stability fuse ⚗️
+## The stability fuse
 
 The ring around the level number at the top is the lab's **stability fuse**. It drains from green to red, and the
 clock next to it shows the time left.
@@ -74,7 +74,7 @@ Every level gets **2:00**, plus **15 seconds for each tube beyond 4** (e.g. 5 tu
 | **Hint** (from level 20) | Shows a good next move: the tube to pour from rises and glows, then the tube to pour into. Tap it again before you move to see the same hint again for free. **5 free per level**; then **AD**: watch a short video for **+1 hint**. If no solution exists from here, it tells you to undo or restart (and no hint is used up) |
 | **+ Tube** | The **half tube** (holds 2 layers) is always on the board, greyed out with a lock and an **AD** tag. Watch a short video (tap it, or the Tube button) to unlock it — **once per level**. Restarting the level locks it again |
 
-## Settings ⚙️
+## Settings
 
 Tap the **gear** at the top right, on the home screen or during a level, to turn **Sound effects**, **Music**,
 **Visual effects** (bubbles, ripples, bursts, the KA-BOOM animation) and **Vibration** on or off, to change the **Language**, and to share the game,

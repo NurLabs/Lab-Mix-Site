@@ -1,33 +1,27 @@
+import { SITE } from '@/config/site'
 import source from '@/content/privacy.md?raw'
-import { Page } from '@/components/Page'
-import { Prose } from '@/components/Markdown'
-import { SITE } from '@/data/site'
+import { MarkdownContents } from '@/ui/Contents'
+import { DocPage } from '@/ui/DocPage'
+import { EmailButton } from '@/ui/EmailButton'
+import { Prose } from '@/ui/Markdown'
 
 const GLANCE = [
-  ['🙅', 'No account', 'No sign-in, no profile, nothing to hack.'],
-  ['📱', 'Progress is saved on your phone', 'We never receive your levels, stars or settings.'],
-  ['📺', 'Ads by Google AdMob', 'AdMob uses your advertising ID to show and measure ads.'],
+  ['No account', 'There is no sign-in and no profile.'],
+  ['Your progress stays with you', 'We never receive your levels, stars or settings.'],
+  ['Ads by Google AdMob', 'AdMob uses your advertising ID to show and measure ads.'],
 ]
 
 export function Privacy() {
   return (
-    <Page emoji="🔒" hue="#c38bff" title="Privacy policy" subtitle="What Lab Mix does with information about you. Short version: very little.">
-      <p className="mt-3 inline-block self-start rounded-full bg-paper px-3 py-1 text-sm text-muted-foreground">Effective date: {SITE.privacyUpdated}</p>
-      <div className="my-5 grid gap-3 sm:grid-cols-2">
-        {GLANCE.map(([i, t, d]) => (
-          <div key={t} className="juicy rounded-2xl bg-paper px-4 py-3">
-            <span aria-hidden className="text-2xl">{i}</span>
-            <b className="block font-heading text-[17px]">{t}</b>
-            <span className="text-sm text-muted-foreground">{d}</span>
-          </div>
+    <DocPage art="run" title="Privacy policy" subtitle="What Lab Mix does with information about you. Short version: very little." aside={<MarkdownContents source={source} />}>
+      <p className="font-semibold">Effective date: {SITE.privacyUpdated}</p>
+      <dl className="my-6 border-2 border-ink bg-white px-5 py-2">
+        {GLANCE.map(([name, text]) => (
+          <div key={name} className="py-2"><dt className="font-display text-lg font-bold">{name}</dt><dd>{text}</dd></div>
         ))}
-        <div className="juicy rounded-2xl bg-paper px-4 py-3">
-          <span aria-hidden className="text-2xl">✉️</span>
-          <b className="block font-heading text-[17px]">Questions?</b>
-          <a className="text-sm text-[#3b6fd8] underline" href={`mailto:${SITE.email}`}>{SITE.email}</a>
-        </div>
-      </div>
+      </dl>
       <Prose source={source} />
-    </Page>
+      <div className="mt-6"><EmailButton /></div>
+    </DocPage>
   )
 }
