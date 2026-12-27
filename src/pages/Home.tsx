@@ -31,14 +31,17 @@ const STEPS = [
 const FEATURES = [
   ['🧪', 'Silky pours', 'Tubes glide, tilt and pour with real-looking liquid. Tap as fast as you like.'],
   ['⭐', 'Three-star chase', 'Beat the fuse in few moves for ★★★, and replay any level to do better.'],
-  ['❓', 'Fresh twists', 'Mystery layers, a slim tube and a single spare tube keep later labs surprising.'],
+  ['❓', 'Fresh twists', 'Corked tubes, mystery layers, a slim tube and a single spare tube keep later labs surprising.'],
+  ['👾', 'Boss levels', 'Every 10th level, a grumpy mixture dares you to sort it, for a gem prize.'],
   ['💡', 'Help when stuck', 'Undo, hints and an extra half tube, so a tricky board never ends your run.'],
+  ['🧴', 'Elixirs', 'Finish a tube, sort the whole board or freeze the fuse. Earn gems by playing and trade them in the Shop.'],
   ['💥', 'A proper KA-BOOM', 'Let the fuse run out and watch the lab go up in an anime explosion.'],
   ['🎓', 'Learn as you play', 'The professor shows you around on level 1, and new tools unlock along the way.'],
-  ['📅', 'A new puzzle daily', 'The Daily Experiment is the same for everyone. Keep a 7-day streak for extra stars.'],
+  ['📅', 'Something new daily', 'A puzzle that is the same for everyone, three quests that pay gems, and a streak to keep.'],
   ['🎨', 'Make it yours', 'Unlock worlds with your stars, each with its own glass and juice colours.'],
   ['🏆', '26 achievements', 'Collect badges, earn points and raise your player level.'],
   ['🗺️', 'A map worth climbing', 'Eight painted labs, each with a story panel waiting halfway up.'],
+  ['👁️', 'Colour symbols', 'Switch on a shape for every colour, great for colour-blind players.'],
   ['🌍', '22 languages', 'The game follows your phone, or pick your own language in Settings.'],
   ['📴', 'Plays offline', 'No account and no sign-in. Your progress is saved on your phone.'],
 ]
@@ -164,7 +167,7 @@ export function Home() {
         <Card className="juicy-deep mt-7 block rounded-[18px] px-5 py-4 text-left text-base ring-0">
           <CardContent className="p-0">
             <strong>Free to play.</strong> Lab Mix shows small banner ads and offers optional videos you can choose to watch for an extra undo, hint, tube or moves.
-            Gems and removing the banners can be bought; both are optional. See the <Link to="/privacy" className="font-medium text-[#3b6fd8] underline">privacy policy</Link> and the <Link to="/terms" className="font-medium text-[#3b6fd8] underline">terms of use</Link>.
+            Gems, a starter pack and removing the banners can be bought; all of them are optional. See the <Link to="/privacy" className="font-medium text-[#3b6fd8] underline">privacy policy</Link> and the <Link to="/terms" className="font-medium text-[#3b6fd8] underline">terms of use</Link>.
           </CardContent>
         </Card>
       </section>
