@@ -18,7 +18,7 @@ export const RELEASES: Release[] = [
     added: [
       'Boss levels: every 10th level is a harder board with its own comic panel and a gem prize.',
       'Corked tubes, from level 26: finish the tube with the key to open the one with the lock.',
-      'Daily quests: three small goals a day that pay gems, and a gem jar that fills with every win.',
+      'Daily quests, on the Daily page: three small goals a day that pay gems, and a gem jar that fills with every win.',
       'Colour symbols: switch on a shape for every colour in Settings.',
       'Potion book: every lab adds a recipe with a note from the professor.',
       'Levels to improve: a list on the map of every level that still misses stars.',
@@ -27,7 +27,7 @@ export const RELEASES: Release[] = [
       'A daily reminder, if you want one.',
       'Gems: earn them by solving new levels, improving your stars and solving the Daily Experiment.',
       'Elixirs, from level 8: the Sorting Elixir finishes a tube, the Master Elixir sorts the whole board, and the Frost Elixir freezes the timer.',
-      'The Shop: a welcome gift, elixirs, gem packs, a starter pack, Remove ads and the way to Customize, all in one place.',
+      'The Shop, with tabs for offers, elixirs, gems and Customize, and a welcome gift inside.',
       'Ad privacy in Settings: change your choice about personalised ads, wherever the law gives you one.',
       'Continue: close the game in the middle of a level and carry on later, with the same board and time.',
     ],

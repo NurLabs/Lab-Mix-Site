@@ -135,7 +135,7 @@ Replay any cleared level from the map to improve its stars.
 
 ## Daily Experiment
 
-From level 10, tap **Daily** on the home screen for a new puzzle every day, the same for everyone. The next one arrives at midnight.
+From level 10, the **Daily** page on the home screen has a new puzzle every day, the same for everyone. The next one arrives at midnight.
 Mondays start gently and Sundays are the hardest.
 
 - The stars you earn here count towards unlocking worlds in **Customize**. They don't open labs on the map.
@@ -144,7 +144,7 @@ Mondays start gently and Sundays are the hardest.
 
 ## Daily quests and the gem jar
 
-From level 6, tap the **tick** button on the home screen. Every day brings **three small quests**, such as solving 3 levels or finishing 10 tubes. Each pays
+From level 6, tap **Daily** on the home screen. Every day brings **three small quests**, such as solving 3 levels or finishing 10 tubes. Each pays
 **5 gems**, and doing all three pays **10 more**.
 
 The **gem jar** is on the same page. Every win puts **2 gems** in it. When it holds **20**, open it and they're yours.
@@ -162,7 +162,7 @@ The Shop also sells gem packs, a one-time **Starter pack** and **Remove ads**. A
 
 ## Customize
 
-From level 15, open the **Shop**, tap **Customize** and swipe through **10 worlds**. Each one comes with a painted background, a glass style and a set
+From level 15, open the **Shop** and its **Customize** tab to see all **10 worlds**. Tap one for a full preview, and swipe to see the next. Each one comes with a painted background, a glass style and a set
 of juice colours. Unlock worlds with the stars you earn. Spending them there never lowers your stars on the map or closes a lab.
 In a world you own, tap **Glass** or **Juice** to mix in other pieces you've unlocked. Worlds only change how the game looks, not how hard it is.
 
