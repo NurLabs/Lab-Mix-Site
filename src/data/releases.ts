@@ -30,6 +30,7 @@ export const RELEASES: Release[] = [
       'Elixirs, from level 8: the Sorting Elixir finishes a tube, the Master Elixir sorts the whole board, and the Frost Elixir freezes the timer.',
       'The Shop, with tabs for offers, elixirs, gems and Customize, and a welcome gift inside.',
       'Ad privacy in Settings: change your choice about personalised ads, wherever the law gives you one.',
+      'Save file: keep your progress in an encrypted file, and open it again after changing phones.',
       'Continue: close the game in the middle of a level and carry on later, with the same board and time.',
     ],
     improved: ['Reward videos start faster, because they load ahead of time.'],

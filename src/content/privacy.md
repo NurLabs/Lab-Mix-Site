@@ -31,6 +31,9 @@ To remember your progress, the game saves a small amount of data **on your devic
 
 The game keeps a second copy of your progress, worlds, badges, stats, gems and purchases on the same device, in case the first gets damaged.
 
+**Save file:** in Settings you can put your game progress, gems and codes of recent purchases in an encrypted file. The game makes it only when you ask, and
+you choose where it goes: a folder on your phone, or another app such as your cloud drive. We never receive it. Uninstalling the game doesn't delete it.
+
 The game doesn't send this data to us or to advertisers. Uninstalling the game (or clearing its data in *Android Settings → Apps → Lab Mix → Storage*)
 removes it from your device. Because we never receive this data, there is nothing for us to delete on our side.
 
@@ -43,7 +46,7 @@ delete it in your phone's backup settings.
 The game uses your device's **vibration / haptics** for feedback. If you switch on the **daily reminder**,
 it asks to show **notifications**. The phone plans them itself: no server is involved, and you can switch them off at any time.
 The game does not request access to your
-contacts, location, camera, microphone, photos or files. It uses the internet to show ads and to ask Google Play whether there is a newer version (see *Updates* below). Links in Settings, such as
+contacts, location, camera, microphone, photos or files. It only sees a folder or save file that you pick yourself. It uses the internet to show ads and to ask Google Play whether there is a newer version (see *Updates* below). Links in Settings, such as
 *How to play* and this policy, open in your browser.
 
 ## Share, rate and feedback buttons

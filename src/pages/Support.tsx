@@ -9,7 +9,7 @@ import { SITE } from '@/data/site'
 const FAQ: { q: string; a: ReactNode }[] = [
   { q: "I don't hear any sounds", a: <>Check <b>Settings → Sound effects</b> in the game and turn up your phone's <b>media</b> volume (not the ringer volume).</> },
   { q: "I don't feel vibration", a: <>Check <b>Settings → Vibration</b> in the game, and make sure vibration isn't turned off for the whole phone. Also update to the latest version: 1.0.2 fixed vibration on many phones.</> },
-  { q: 'I lost my progress', a: <>Progress is saved on your phone, and we don't keep a copy, so we can't restore it. If Android backup was on, reinstalling the game may bring it back from your own Google backup.</> },
+  { q: 'I lost my progress', a: <>Progress is saved on your phone, and we don't keep a copy, so we can't restore it. If you made a <b>save file</b>, open it in <b>Settings → Save file</b>. If Android backup was on, reinstalling the game may bring it back from your own Google backup.</> },
   { q: 'How do I delete my data?', a: <>Uninstall the game, or go to <i>Android Settings → Apps → Lab Mix → Storage → Clear data</i>. We don't store any of your data ourselves. See the <Link className="text-[#3b6fd8] underline" to="/privacy">privacy policy</Link>.</> },
   { q: 'The game is slow on my phone', a: <>Update to the latest version, which is lighter and adjusts itself on slower phones. You can also turn off <b>Settings → Visual effects</b>. Still slow? Email us your phone's model.</> },
   { q: 'How do I change the language?', a: <>Open <b>Settings → Language</b> in the game and pick one of 22, or keep <b>Same as phone</b>. Yours isn't there, or a translation reads oddly? Email us.</> },

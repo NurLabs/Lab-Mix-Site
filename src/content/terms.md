@@ -26,7 +26,7 @@ The game is free to play, and every level can be solved without paying. You can 
 
 Google Play handles the payment and shows the price before you confirm. Google Play's rules apply to payments and refunds, and
 your legal rights as a buyer stay as they are. *Remove ads* belongs to your Google account: on a new phone, tap *Restore purchases* in the Shop.
-Gems and elixirs are saved on your phone only, so they can be lost if you uninstall the game. If a purchase doesn't arrive, email us.
+Gems and elixirs are saved on your phone only, so they can be lost if you uninstall the game without making a save file. If a purchase doesn't arrive, email us.
 
 ## Ads
 
@@ -43,8 +43,8 @@ swapped for money or moved to another person.
 
 ## Your progress
 
-Your progress is saved on your phone, and we have no copy of it. If you uninstall the game, clear its data or change phones,
-your progress may be lost and we can't restore it.
+Your progress is saved on your phone, and we have no copy of it. You can keep one yourself with **Settings → Save file**. If you uninstall the game, clear its data or change phones,
+progress without a save file may be lost and we can't restore it.
 
 ## Updates
 

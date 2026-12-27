@@ -85,6 +85,14 @@ rate it, or send us feedback.
 
 There are 22 languages: search for yours, or keep **Same as phone**. The fuse is paused while Settings is open (and while the game is in the background).
 
+## Save file
+
+In Settings, tap **Save file** to keep your levels, stars, gems and worlds in one encrypted file, for example before changing phones.
+
+- **Save on this phone** puts it in a folder you pick. **Send or upload** hands it to another app, such as your cloud drive.
+- **Open a save file** shows what's inside and asks first. Restoring replaces all the progress and gems you have in the game at that moment.
+- *Remove ads* isn't in the file: on a new phone, tap **Restore purchases** in the Shop.
+
 ## Leaving a level
 
 Press **Back** once and a reminder pops up; press it again (or tap **Home**) to get **"Quit this level?"**.
