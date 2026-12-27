@@ -7,9 +7,7 @@ Pages: home, how to play, what's new, support, terms and the privacy policy (the
 
 ## Stack
 
-- [Vite](https://vite.dev) + React + TypeScript
-- [Tailwind CSS](https://tailwindcss.com) + [shadcn/ui](https://ui.shadcn.com) (button, card, badge, accordion, carousel), themed in the game's colours
-- Embla carousel autoplay for the slideshows, `react-markdown` for long text
+- [Vite](https://vite.dev) + React + TypeScript, [Tailwind CSS](https://tailwindcss.com), `react-markdown` for long text
 - Every route is **prerendered** to static HTML at build time (`scripts/prerender.ts`), then hydrated, so the pages work for crawlers and return 200 on GitHub Pages
 
 ## Develop
@@ -17,28 +15,31 @@ Pages: home, how to play, what's new, support, terms and the privacy policy (the
 ```bash
 npm install
 npm run dev        # http://localhost:5173/Lab-Mix-Site/
-npm run build      # typecheck + client build + SSR build + prerender → dist/
+npm run build      # typecheck + client build + SSR build + prerender + checks → dist/
 npm run preview    # serve dist/
 npm run lint
+npm run check      # demo boards are solvable, nothing personal in dist/ (part of the build)
 ```
 
 Node 22.18 or newer (the prerender script is TypeScript run directly by Node).
 
-## Where things live
+## Structure
 
-| What | Where |
+| Folder | What it holds |
 |---|---|
-| Site facts (name, email, URL, routes and their titles) | `src/data/site.ts` |
-| Slideshow content (screenshots, labs, comic panels) | `src/data/slides.ts`, images in `public/img/` |
-| Release notes (add every version, newest first) | `src/data/releases.ts` |
-| Privacy policy, terms and how-to-play text | `src/content/*.md` |
-| Support FAQ | `src/pages/Support.tsx` |
-| Theme colours and "juicy" utilities | `src/index.css` |
-| Juicy button variants (`sun`, `mint`, `sky`, `pink`; sizes `chunky`, `icon-chunky`) | `src/components/ui/button.tsx` |
+| `src/app/` | The shell: entry points, router, header, footer |
+| `src/config/` | `site.ts` (name, URL, Google Play link, policy dates), `routes.ts` (every page with its title, and the menus), `contact.ts` (support inbox) |
+| `src/content/` | All words and lists: labs, worlds, features, release notes, FAQ, how to play, privacy, terms |
+| `src/features/` | Interactive parts: `demo/` (the playable boards; `rules.ts` has no UI), `labs/`, `worlds/` |
+| `src/pages/` | One file per page; `home/` has one file per section |
+| `src/ui/` | Shared pieces: reading page, phone, folds, buttons, markdown |
+| `src/styles/` | Colours, fonts and the `headline`, `panel`, `chunky` utilities |
 
-Adding a page: create it in `src/pages/`, add a `<Route>` in `src/App.tsx` and an entry in `ROUTES` (`src/data/site.ts`) so it gets prerendered and listed in the sitemap.
-
-When the privacy policy changes, update `privacyUpdated` in `src/data/site.ts` (`termsUpdated` for the terms).
+- **The game is out on Google Play:** set `playUrl` in `src/config/site.ts`, and every "Coming soon" becomes a store button.
+- **New version:** add it on top of `src/content/releases.ts`.
+- **New page:** add it to `ROUTES` in `src/config/routes.ts`, then to `PAGES` in `src/app/App.tsx`. It gets prerendered and listed in the sitemap.
+- **Policy changed:** update `privacyUpdated` or `termsUpdated` in `src/config/site.ts`.
+- **Nothing personal:** the build fails when an email address, a local path or photo details end up in the site. The support inbox opens from a button and is never printed.
 
 ## Deploy
 
