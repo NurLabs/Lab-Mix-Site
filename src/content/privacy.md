@@ -23,12 +23,13 @@ To remember your progress, the game saves a small amount of data **on your devic
 | Whether you have watched the story intro, and which tip cards you've seen | So they don't replay every time |
 | Your Daily Experiment results (stars and moves for each day) | To show your calendar and streak, and count the stars you earned |
 | The level you haven't finished yet (board, moves, time left) | So you can continue it after closing the game |
-| Your gems and elixirs, whether you own "Remove ads", and codes of recent purchases | To keep what you have, and to never count a purchase twice |
+| Your daily quests, and counts such as tubes finished and your fastest win | To show your quests, stats and potion book |
+| Your gems and elixirs, whether you own "Remove ads" or the starter pack, and codes of recent purchases | To keep what you have, and to never count a purchase twice |
 | Which newly unlocked buttons you've already opened | So the "New" label goes away |
-| Your settings (sound, music, visual effects, vibration, language) | To remember your preferences |
+| Your settings (sound, music, visual effects, vibration, colour symbols, daily reminder, language) | To remember your preferences |
 | How many levels you've won | To decide when to show the store's "rate this app" prompt |
 
-The game keeps a second copy of your progress, worlds, badges, gems and purchases on the same device, in case the first gets damaged.
+The game keeps a second copy of your progress, worlds, badges, stats, gems and purchases on the same device, in case the first gets damaged.
 
 The game doesn't send this data to us or to advertisers. Uninstalling the game (or clearing its data in *Android Settings → Apps → Lab Mix → Storage*)
 removes it from your device. Because we never receive this data, there is nothing for us to delete on our side.
@@ -39,16 +40,19 @@ delete it in your phone's backup settings.
 
 ## Permissions
 
-The game uses your device's **vibration / haptics** for feedback. It does not request access to your
+The game uses your device's **vibration / haptics** for feedback. If you switch on the **daily reminder**,
+it asks to show **notifications**. The phone plans them itself: no server is involved, and you can switch them off at any time.
+The game does not request access to your
 contacts, location, camera, microphone, photos or files. It uses the internet to show ads and to ask Google Play whether there is a newer version (see *Updates* below). Links in Settings, such as
 *How to play* and this policy, open in your browser.
 
 ## Share, rate and feedback buttons
 
-The Settings screen has buttons that hand off to other apps **only when you tap them**:
+The game has buttons that hand off to other apps **only when you tap them**:
 
 - **Share** opens your device's share sheet with a short message and the game's store link. You
   choose where (if anywhere) it goes.
+- **Share** on a solved Daily Experiment does the same with a picture of your result (date, stars, moves and streak), made on your phone.
 - **Rate** opens the game's store page.
 - **Feedback** opens your email app with a pre-filled message to our support address, including the
   app version and your device platform (e.g. "android 34") so we can help. Nothing is sent unless you
@@ -93,7 +97,7 @@ crash data for the SDK). See [how Google uses information from apps that use its
 
 ## Purchases
 
-If you buy gems or *Remove ads*, **Google Play** handles the payment under its own privacy policy. The game only learns from Google Play what was
+If you buy gems, the starter pack or *Remove ads*, **Google Play** handles the payment under its own privacy policy. The game only learns from Google Play what was
 bought, and keeps that on your phone. We never see your card or payment details. Like every developer on Google Play, we can see a list of orders
 there (for example the order number, product, price and country), which we use for refunds, support and accounting.
 

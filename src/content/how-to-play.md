@@ -31,11 +31,16 @@ If a move isn't allowed you'll hear a buzz, the tube gives a little shake, and y
 
 A card explains each one the first time you meet it.
 
+- **Corked tubes** (from level 26): the tube with the **lock** is shut. Finish the tube with the **key** beside it and the cork pops out.
 - **Mystery layers "?"** (from level 51): some lower layers are hidden. A hidden layer is revealed as
   soon as it becomes the top layer of its tube (pour off whatever sits above it).
 - **Slim tube** (from level 76): one spare tube holds only **3 layers**. Use it as a helper; it can
   never be a finished tube.
 - **One spare tube** (from level 126): only one empty tube, so plan your moves and keep an Undo handy.
+
+### Boss levels
+
+Every **10th level** is a boss: a grumpy mixture with a harder board. Beat it for the first time to win **15 extra gems**. Bosses are marked with a skull on the map.
 
 ## The stability fuse ⚗️
 
@@ -73,7 +78,12 @@ Every level gets **2:00**, plus **15 seconds for each tube beyond 4** (e.g. 5 tu
 
 Tap the **gear** at the top right, on the home screen or during a level, to turn **Sound effects**, **Music**,
 **Visual effects** (bubbles, ripples, bursts, the KA-BOOM animation) and **Vibration** on or off, to change the **Language**, and to share the game,
-rate it, or send us feedback. There are 22 languages: search for yours, or keep **Same as phone**. The fuse is paused while Settings is open (and while the game is in the background).
+rate it, or send us feedback.
+
+- **Colour symbols** puts a different shape on every colour, so you can tell them apart without seeing the colours.
+- **Daily reminder** (from level 10) sends a notification at 6 pm when today's puzzle is still waiting. It's off until you switch it on.
+
+There are 22 languages: search for yours, or keep **Same as phone**. The fuse is paused while Settings is open (and while the game is in the background).
 
 ## Leaving a level
 
@@ -117,6 +127,8 @@ Replay any cleared level from the map to improve its stars.
 - Each lab has a **story panel** partway up. Clear the lab's 10th level to read it.
 - Every 5th level is a little trickier and has a spiky badge. The last one in a lab has a red badge.
 - Tap the **dots** on the right to jump between the labs you've opened, and **Level …** at the bottom to go back to your own level.
+- The **book** button opens the **Potion book**: every lab you reach adds a recipe with a note from the professor.
+- The **star** button lists the **levels to improve**: every solved level that still misses stars. Tap one to play it.
 - Dark silhouettes show the labs ahead, and some that are still being made.
 
 **Play** opens your furthest open level. If you closed the game in the middle of a level, it says **Continue** and brings that board back.
@@ -127,7 +139,15 @@ From level 10, tap **Daily** on the home screen for a new puzzle every day, the 
 Mondays start gently and Sundays are the hardest.
 
 - The stars you earn here count towards unlocking worlds in **Customize**. They don't open labs on the map.
+- Solved it? Tap **Share** to send friends a picture of your result. It never gives the solution away.
 - Solve it every day to build a **streak**: every 7 days in a row give **5 extra stars**.
+
+## Daily quests and the gem jar
+
+From level 6, tap the **tick** button on the home screen. Every day brings **three small quests**, such as solving 3 levels or finishing 10 tubes. Each pays
+**5 gems**, and doing all three pays **10 more**.
+
+The **gem jar** is on the same page. Every win puts **2 gems** in it. When it holds **20**, open it and they're yours.
 
 ## Gems, elixirs and the Shop
 
@@ -138,7 +158,7 @@ then tap **Elixirs** under the board to use one (from level 8). Each works once 
 - **Master Elixir** (120 gems): sorts everything that's left.
 - **Frost Elixir** (25 gems): freezes the timer for 20 seconds, at no cost in stars.
 
-The Shop also sells gem packs and **Remove ads**. Both are optional.
+The Shop also sells gem packs, a one-time **Starter pack** and **Remove ads**. All of them are optional.
 
 ## Customize
 
@@ -150,6 +170,8 @@ In a world you own, tap **Glass** or **Juice** to mix in other pieces you've unl
 
 From level 5, tap **Trophies** on the home screen to see all **26 achievements**. When you've earned a badge, tap it to **collect** it: its points raise
 your player level. Tap any badge to see how to get it.
+
+**Your stats** on the same page shows the tubes you've finished, your best daily streak, your fastest win and more. Wins with an elixir or **Continue** don't count as fastest.
 
 ## Story
 
