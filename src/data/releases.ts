@@ -1,6 +1,7 @@
 /** What's new, newest first. Add each version here before it goes out. */
 export type Release = {
   version: string
+  /** Day and month in words, e.g. '27 December 2026'. */
   date: string
   title: string
   intro: string
@@ -12,7 +13,7 @@ export type Release = {
 export const RELEASES: Release[] = [
   {
     version: '1.0.5',
-    date: 'December 2026',
+    date: '27 December 2026',
     title: 'Bosses, quests and a Shop',
     intro: 'Beat grumpy bosses, pop corked tubes, earn gems, and pick up a level where you left it.',
     added: [
@@ -36,7 +37,7 @@ export const RELEASES: Release[] = [
   },
   {
     version: '1.0.4',
-    date: 'December 2026',
+    date: '24 December 2026',
     title: 'Daily puzzles, 22 languages',
     intro: 'A fresh puzzle every day, the lab in your language, and a KA-BOOM worth watching.',
     added: [
@@ -57,7 +58,7 @@ export const RELEASES: Release[] = [
   },
   {
     version: '1.0.3',
-    date: 'December 2026',
+    date: '23 December 2026',
     title: 'The big makeover',
     intro: 'New art everywhere, a trophy shelf, and a lighter game for slower phones.',
     added: [
@@ -82,7 +83,7 @@ export const RELEASES: Release[] = [
   },
   {
     version: '1.0.2',
-    date: 'December 2026',
+    date: '10 December 2026',
     title: 'Music and a new look',
     intro: 'The lab gets a soundtrack, and your tubes get dressed up.',
     added: [
@@ -95,7 +96,7 @@ export const RELEASES: Release[] = [
   },
   {
     version: '1.0.1',
-    date: 'November 2026',
+    date: '30 November 2026',
     title: 'Fairer stars',
     intro: 'Clearer goals, kinder stars and an easier way into the next lab.',
     added: [
@@ -111,7 +112,7 @@ export const RELEASES: Release[] = [
   },
   {
     version: '1.0.0',
-    date: 'November 2026',
+    date: '30 November 2026',
     title: 'The lab opens',
     intro: 'The first version of Lab Mix.',
     added: [
