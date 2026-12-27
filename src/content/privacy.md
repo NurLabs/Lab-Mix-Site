@@ -1,6 +1,6 @@
 Lab Mix — Color Sort Experiment ("the game") is developed by NurLabs ("we").
 This policy explains what the game does with information about you. Short version: **we never receive your game data**;
-the only third party in the game is **Google AdMob**, which shows its ads (see *Advertising* below).
+the game works with two Google services: **AdMob**, which shows its ads, and **Google Play**, which handles purchases (see below).
 
 
 ## Information we collect
@@ -22,6 +22,8 @@ To remember your progress, the game saves a small amount of data **on your devic
 | The achievement badges you've collected, and whether you've had a KA-BOOM | To show your badges, points and player level |
 | Whether you have watched the story intro, and which tip cards you've seen | So they don't replay every time |
 | Your Daily Experiment results (stars and moves for each day) | To show your calendar and streak, and count the stars you earned |
+| The level you haven't finished yet (board, moves, time left) | So you can continue it after closing the game |
+| Your gems and elixirs, whether you own "Remove ads", and codes of recent purchases | To keep what you have, and to never count a purchase twice |
 | Which newly unlocked buttons you've already opened | So the "New" label goes away |
 | Your settings (sound, music, visual effects, vibration, language) | To remember your preferences |
 | How many levels you've won | To decide when to show the store's "rate this app" prompt |
@@ -72,7 +74,7 @@ Ads are limited to content rated suitable for general audiences with parental gu
 The game shows ads using **Google AdMob** (Google's Mobile Ads SDK):
 
 - a small **banner** at the bottom of the home screen and below the game controls (never over the puzzle), and
-- **optional videos** you can choose to watch for an extra tube, undo, hint or 5 more moves. These play only when
+- **optional videos** you can choose to watch for an extra tube, undo, hint, 5 more moves or free gems. These play only when
   you tap **Watch**.
 
 To show, measure and limit ads, and to prevent fraud, the SDK may collect and share with Google:
@@ -88,9 +90,15 @@ crash data for the SDK). See [how Google uses information from apps that use its
 - You can reset or delete your advertising ID, or opt out of personalised ads, in your device
   settings (Android: *Settings → Google → Ads* or *Privacy → Ads*).
 
+## Purchases
+
+If you buy gems or *Remove ads*, **Google Play** handles the payment under its own privacy policy. The game only learns from Google Play what was
+bought, and keeps that on your phone. We never see your card or payment details. Like every developer on Google Play, we can see a list of orders
+there (for example the order number, product, price and country), which we use for refunds, support and accounting.
+
 ## Third parties
 
-Apart from Google AdMob (above), the game contains no third-party advertising, analytics or social SDKs. Fonts and icons are bundled
+Apart from Google AdMob and Google Play (above), the game contains no third-party advertising, analytics or social SDKs. Fonts and icons are bundled
 with the app and are not loaded from the internet.
 
 Google Play's own privacy policy applies to downloading and installing the game.

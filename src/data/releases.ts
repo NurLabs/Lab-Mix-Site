@@ -11,6 +11,19 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    version: '1.0.5',
+    date: 'December 2026',
+    title: 'The Shop opens',
+    intro: 'Earn gems, brew elixirs, and pick up a level where you left it.',
+    added: [
+      'Gems: earn them by solving new levels, improving your stars and solving the Daily Experiment.',
+      'Elixirs, from level 8: the Sorting Elixir finishes a tube, the Master Elixir sorts the whole board, and the Frost Elixir freezes the timer.',
+      'The Shop: a welcome gift, elixirs, gem packs, Remove ads and the way to Customize, all in one place.',
+      'Continue: close the game in the middle of a level and carry on later, with the same board and time.',
+    ],
+    fixed: ['Quitting a level now really starts it again next time.'],
+  },
+  {
     version: '1.0.4',
     date: 'December 2026',
     title: 'Daily puzzles, 22 languages',

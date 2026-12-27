@@ -164,7 +164,7 @@ export function Home() {
         <Card className="juicy-deep mt-7 block rounded-[18px] px-5 py-4 text-left text-base ring-0">
           <CardContent className="p-0">
             <strong>Free to play.</strong> Lab Mix shows small banner ads and offers optional videos you can choose to watch for an extra undo, hint, tube or moves.
-            There are no in-app purchases. See the <Link to="/privacy" className="font-medium text-[#3b6fd8] underline">privacy policy</Link> and the <Link to="/terms" className="font-medium text-[#3b6fd8] underline">terms of use</Link>.
+            Gems and removing the banners can be bought; both are optional. See the <Link to="/privacy" className="font-medium text-[#3b6fd8] underline">privacy policy</Link> and the <Link to="/terms" className="font-medium text-[#3b6fd8] underline">terms of use</Link>.
           </CardContent>
         </Card>
       </section>

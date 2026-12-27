@@ -97,7 +97,7 @@ Every level starts at **★★★ with a full star meter** (the gold bar at the 
 - A star you lose **blinks three times and turns grey**.
 
 The meter shows whichever is lower, and you get the stars it shows **at the moment you solve the level**.
-Using **Hint** or **+ Tube** caps it at ★★, and **Continue** after a KA-BOOM or **extra moves** from a video cap it at ★. A solved
+Using **Hint**, **+ Tube** or a **Sorting Elixir** caps it at ★★. A **Master Elixir**, **Continue** after a KA-BOOM and **extra moves** from a video cap it at ★. A solved
 level always earns at least ★. Undo takes undone moves off your count.
 
 Your **best** result for every level is saved. Tap **Replay** on the win card to try for more stars; a replay can only improve your best.
@@ -119,7 +119,7 @@ Replay any cleared level from the map to improve its stars.
 - Tap the **dots** on the right to jump between the labs you've opened, and **Level …** at the bottom to go back to your own level.
 - Dark silhouettes show the labs ahead, and some that are still being made.
 
-**Play** always continues at your furthest open level.
+**Play** opens your furthest open level. If you closed the game in the middle of a level, it says **Continue** and brings that board back.
 
 ## Daily Experiment
 
@@ -129,9 +129,20 @@ Mondays start gently and Sundays are the hardest.
 - The stars you earn here count towards unlocking worlds in **Customize**. They don't open labs on the map.
 - Solve it every day to build a **streak**: every 7 days in a row give **5 extra stars**.
 
+## Gems, elixirs and the Shop
+
+Solving a new level earns **3 gems**, plus **2 for every new star**. A Daily Experiment earns **10**. Trade them in the **Shop** for elixirs,
+then tap **Elixirs** under the board to use one (from level 8). Each works once per level, and its pours don't count as moves:
+
+- **Sorting Elixir** (40 gems): finishes one tube for you.
+- **Master Elixir** (120 gems): sorts everything that's left.
+- **Frost Elixir** (25 gems): freezes the timer for 20 seconds, at no cost in stars.
+
+The Shop also sells gem packs and **Remove ads**. Both are optional.
+
 ## Customize
 
-From level 15, tap **Customize** on the home screen and swipe through **10 worlds**. Each one comes with a painted background, a glass style and a set
+From level 15, open the **Shop**, tap **Customize** and swipe through **10 worlds**. Each one comes with a painted background, a glass style and a set
 of juice colours. Unlock worlds with the stars you earn. Spending them there never lowers your stars on the map or closes a lab.
 In a world you own, tap **Glass** or **Juice** to mix in other pieces you've unlocked. Worlds only change how the game looks, not how hard it is.
 

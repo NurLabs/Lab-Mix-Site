@@ -7,8 +7,8 @@ export const SITE = {
   url: 'https://nurlabs.github.io/Lab-Mix-Site',
   description: 'A colour sort puzzle game. Pour, sort and seal 200 levels of bubbling potions before the lab goes KA-BOOM.',
   playStatus: 'Coming soon to Google Play',
-  privacyUpdated: '26 December 2026',
-  termsUpdated: '26 December 2026',
+  privacyUpdated: '27 December 2026',
+  termsUpdated: '27 December 2026',
 } as const
 
 declare const __IMAGE_VERSIONS__: Record<string, string>

@@ -17,17 +17,28 @@ Recording and sharing your own gameplay, in videos or streams for example, is fi
 The game is not directed at children under 13. If you are under the age of majority where you live, ask a parent
 or guardian to read these terms with you.
 
-## Price and ads
+## Price and purchases
 
-The game is free to play and has no in-app purchases. It shows ads through Google AdMob: small banners, and
+The game is free to play, and every level can be solved without paying. You can choose to buy:
+
+- **gem packs**, to trade for elixirs in the Shop, and
+- **Remove ads**, which takes away the banners for good. Optional videos stay.
+
+Google Play handles the payment and shows the price before you confirm. Google Play's rules apply to payments and refunds, and
+your legal rights as a buyer stay as they are. *Remove ads* belongs to your Google account: on a new phone, tap *Restore purchases* in the Shop.
+Gems and elixirs are saved on your phone only, so they can be lost if you uninstall the game. If a purchase doesn't arrive, email us.
+
+## Ads
+
+The game shows ads through Google AdMob: small banners, and
 optional videos you can choose to watch for a reward such as an extra undo, hint, tube or moves.
 
 You get the reward once the video has been watched to the end. If no video is available, or you close it early, there is no
 reward and nothing is used up. What an ad offers is up to the advertiser, not us.
 
-## Stars, worlds and badges
+## Stars, gems, worlds and badges
 
-Stars, worlds, badges, points and power-ups exist only inside the game. They have no cash value and can't be sold,
+Stars, gems, elixirs, worlds, badges, points and power-ups exist only inside the game. They have no cash value and can't be sold,
 swapped for money or moved to another person.
 
 ## Your progress
