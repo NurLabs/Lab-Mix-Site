@@ -3,12 +3,15 @@ export type Lab = { src: string; name: string; levels: string; color: string; bg
 
 export const GAMEPLAY: Shot[] = [
   { src: 'img/shots/pour.jpg', alt: 'A tube tilting and pouring red liquid into another tube under a starry sky', caption: 'Tap, tilt, pour' },
+  { src: 'img/shots/boss.jpg', alt: 'A grumpy flask with a wicked grin says: You again? I\'ll boil over before you sort me!', caption: 'Beat the bosses' },
+  { src: 'img/shots/cork.jpg', alt: 'A level with a corked tube marked with a lock, next to a tube marked with a key', caption: 'Find the key, pop the cork' },
   { src: 'img/shots/mystery.jpg', alt: 'A level with a hidden question-mark layer', caption: 'Mystery layers hide colours' },
   { src: 'img/shots/kaboom.jpg', alt: 'A huge anime explosion fills the lab under the word KA-BOOM!', caption: 'Beat the fuse, or KA-BOOM!' },
   { src: 'img/shots/win.jpg', alt: 'Sorted! card with three stars', caption: 'Chase three stars' },
-  { src: 'img/shots/map.jpg', alt: 'Painted greenhouse map with levels, stars and a comic panel of Pip', caption: 'Climb the painted map' },
+  { src: 'img/shots/map.jpg', alt: 'Painted greenhouse map with levels, stars, Pip and a boss marked with a skull', caption: 'Climb the painted map' },
   { src: 'img/shots/title.jpg', alt: 'Home screen with five glowing tubes and a Play button', caption: 'Jump right in' },
-  { src: 'img/shots/daily.jpg', alt: 'Daily Experiment screen with a Play button, a streak bar and a December calendar', caption: 'A new puzzle every day' },
+  { src: 'img/shots/daily.jpg', alt: 'Daily page with the Daily Experiment, three quests and a gem jar', caption: 'A puzzle and quests every day' },
+  { src: 'img/shots/shop.jpg', alt: 'Shop with a striped awning and three elixirs for gems', caption: 'Stock up on elixirs' },
   { src: 'img/shots/customize.jpg', alt: 'Customize screen showing the Sakura Gate world', caption: 'Pick your world' },
 ]
 
